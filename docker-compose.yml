@@ -1,0 +1,12 @@
+version: "3.9"
+services:
+  chatnow:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - JWT_SECRET=chatnow_secret_key_2025_stable
+      - ADMIN_KEY=admin123
+      - CANONICAL_HOST=chatnow.co.in
+    restart: unless-stopped
